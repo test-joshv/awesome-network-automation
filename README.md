@@ -62,8 +62,8 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 
 # Community
 
+- [Ansible Community Guide](https://docs.ansible.com/projects/ansible/latest/community/index.html) - Communicating with the Ansible community, support channels, and ways to get involved.
 - [Ansible Google Groups](https://groups.google.com/forum/#!forum/ansible-project) - Ansible's mailing list and forum!
-- [IRC Ansible](https://docs.ansible.com/ansible/community.html#irc-channel) - Ansible IRC Channels.
 - [Chef Community](https://community.chef.io/) - The complete offical list of Chef Community resources.
 - [Infrahub Community](https://discord.gg/opsmill) - Discord server for the Infrahub community to discuss infrastructure automation, ask questions, and connect with other users.
 - [Network Automation Forum](https://networkautomation.forum/) - A conference focused on Network Automation.
@@ -71,8 +71,8 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [Puppet Community](https://puppet.com/community/) - The complete offical list of Puppet Community resources.
 - [Salt Formulas](https://groups.google.com/forum/#!forum/salt-formulas) - The SaltStack formulas working group.
 - [Salt Networks](https://groups.google.com/forum/#!forum/salt-networks) - A centralized group for talking about network device automation with SaltStack.
+- [Salt Project Community Discord](https://discord.gg/J7b7EscrAs) - The official Discord of the Salt Project community (migrated from Slack in March 2024).
 - [Salt Users](https://groups.google.com/forum/#!forum/salt-users) - The official forum of the Salt community.
-- [SaltStack Community Slack ](https://saltstackcommunity.slack.com/) - The official Slack of Saltstack Project.
 
 # Events / Meetup
 
@@ -93,7 +93,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 
 - [CML - Training videos @ learningnetwork.cisco.com](https://learningnetwork.cisco.com/s/cml-training-videos) - Learning and Certifications at Cisco has created a series of in-depth training videos to assist users with installing and operating Cisco Modeling Labs (CML). This video series also provides a few videos on some of the more advanced features that CML offers.
 - [DevNet Academy](https://devnet-academy.com) - Self-paced e-learning with theory, exercises and quizzes for the Cisco Certified DevNet Expert exam by Luca Gubler.
-- [DevNet Expert Training](https://www.devnetexperttraining.com) - Training resources targeting the Cisco Certified DevNet Expert exam topics, including bootcamp courses by Andreas Baekdahl.
+- [DevNet Expert Training](https://ccie-automation.com/) - Cisco DevNet Expert and CCIE Automation training by Andreas Baekdahl (formerly devnetexperttraining.com).
 - [GNS3 Academy - Instructor David Bombal](https://academy.gns3.com/courses/author/12794) - Offers an inexpensive set of introductions to Ansible and Python for Network Engineers, among other courses.
 - [ipSpace.net](https://www.ipspace.net/Training) - Numerous courses, webinars, and videos covering SDN, network automation, cloud computing, virtualization technologies, IPv6, VPNs, and much more.
 - [Model-Driven Network Configuration Tutorial](https://martimy.github.io/model-driven-configuration-tutorial) - Hands-on lab using Containerlab, NETCONF, gNMI, and YANG to configure Nokia SR Linux and Arista cEOS devices, focused on understanding the model layer before automation tooling.
@@ -114,7 +114,6 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 | [Automating Your Circuit Maintenance Notifications](https://www.youtube.com/watch?v=m6bOFnY3jQE) | Josh VanDeraa, NANOG | 2022 |
 | [Nautobot Overview](https://www.youtube.com/watch?v=_vq-rtTRLRk&list=PLinuRwpnsHadCKcgqwnikyMZEWZX1raMB&index=16) | Network to Code, Network Field Day 24 | 2021 |
 | [Automation without Config Deployment](https://www.youtube.com/watch?v=qw6jKa7yLBQ) | Ken Celenza, NANOG | 2021 |
-| [Cisco DevNet Day 2020](https://developer.cisco.com/events/devnetday20/) | Todd Nightingale (Cisco SVP/GM) | 2020 |
 | [Interop Network Automation track](https://www.youtube.com/watch?v=5qTC3lZYX34&list=PLjA0bhxgryJ35D79ZRrNLMaZNaL3NAvEa) | Network to Code hosted Interop event | 2020 |
 | [NetBox Day](https://www.youtube.com/watch?v=ZHH0Kjx55LM&list=PLjA0bhxgryJ3VcbLIZqY2F2QfUcdRhxZS) | Network to Code hosted event | 2020 |
 | [Network Automation: The Hype vs. Reality](https://youtu.be/fFHL2o033Zc) | Jonah Kowall, NANOG | 2020 |
@@ -131,7 +130,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 | [Experiences with network automation at Dyn](https://www.youtube.com/watch?v=a4s15nmjDkE) | Carlos Vicente, NANOG 67 | 2016 |
 | [Abstract all the things](https://www.youtube.com/watch?v=Ym5kFJhCLJc) | David Barroso, SDN and Network Automation Meetup, Stockholm [presentation](https://www.dravetech.com/presos/abstraction.html). | 2016 |
 | [How Facebook Learned to Stop Worrying and Love the Network](https://ripe71.ripe.net/archives/video/152/) | Jose Leitao, David Rothera, RIPE71 [slide deck](https://ripe71.ripe.net/wp-content/uploads/presentations/4-DR-NMS-ng-v2.pdf). | 2015 |
-| [NAPALM](https://www.youtube.com/watch?v=93q-dHC0u0I) | David Barroso, Elisa Jasinska, NANOG 64 [slide deck](https://www.nanog.org/sites/default/files/meetings/NANOG64/1043/20150601_Jasinska_Network_Automation_And_v1.pdf). | 2015 |
+| [NAPALM](https://www.youtube.com/watch?v=93q-dHC0u0I) | David Barroso, Elisa Jasinska, NANOG 64 [slide deck](https://web.archive.org/web/20160126215726/https://www.nanog.org/sites/default/files//meetings/NANOG64/1043/20150602_Jasinska_Network_Automation_And_v2.pdf). | 2015 |
 | [What Is NetDevOps](https://ripe71.ripe.net/archives/video/154/) | Leslie Carr, RIPE71, [slide deck](https://ripe71.ripe.net/wp-content/uploads/presentations/54-LeslieCarr_What_is_NetDevOps_Why_RIPE71.pdf). | 2015 |
 
 
@@ -147,7 +146,6 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [Josh-V](https://josh-v.com/) - The Network Automation thoughts of Josh VanDeraa.
 - [Mircea Ulinic](https://mirceaulinic.net/) - Random thoughts of Mircea Ulinic. May include event-driven network automation, vendor bashing or machine learning (TBD).
 - [MTU Ninja](https://vincent.bernat.ch/en/blog#tag-network-automation) - The Network Automation thoughts of Vincent Bernat.
-- [Napalm-automation](https://napalm-automation.net/blog/) - News and updates about the NAPALM project.
 - [Network to Code](https://blog.networktocode.com/) - Network to Code's blog sharing thoughts, ideas, and tips all about network automation.
 - [Networklore](https://networklore.com/blog) - The Network Automation thoughts of Patrick Ogenstad.
 - [Network OP](https://networkop.co.uk/) - The Network Automation thoughts of Michael Kashin.
@@ -155,10 +153,10 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [Open-Source Routing and Network Simulation - Brian Linkletter](https://www.brianlinkletter.com/) - Blog about the open-source network emulation and network simulation tools by Brian Linkletter.
 - [OpsMill Blog](https://opsmill.com/blog/) - Business strategy & technical deep dives for powering infrastructure automation.
 - [Packet Coders](https://packetcoders.io/tag/blog) - The Network Automation thoughts of Rick Donato.
-- [Packet Life](http://packetlife.net/) - The Network Automation thoughts of Jeremy Stretch.
+- [Packet Life](https://web.archive.org/web/20241002022649/https://packetlife.net/) - The Network Automation thoughts of Jeremy Stretch (blog is offline; archived).
 - [Python for Network Engineers](https://pynet.twb-tech.com/blog/) - Articles on Netmiko, NAPALM, and Ansible by Kirk Byers.
 - [Scott Lowe](https://blog.scottlowe.org) - The Network Automation thoughts of Scott Lowe.
-- [Wim Wauters](https://blog.wimwauters.com/categories/all/) - The Network Automation thoughts of Wim Wauters.
+- [Wim Wauters](https://web.archive.org/web/20240812221807/https://blog.wimwauters.com/) - The Network Automation thoughts of Wim Wauters (blog is offline; archived).
 
 # Programming Topics
 
@@ -166,17 +164,17 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 
 ### YAML
 
- - [Getting Started and Basics](http://www.yaml.org/start.html) - Introduction to YAML
+ - [Getting Started and Basics](https://web.archive.org/web/20210712000644/https://yaml.org/start.html) - Introduction to YAML (archived from yaml.org).
  - [Online Validator](https://yaml-online-parser.appspot.com/) - Online YAML Parser.
  - [Sample YAML documents describing common data structures](https://github.com/ipspace/NetOpsWorkshop/tree/master/YAML) - YAML examples courtesy of Ivan Pepelnjak.
  - [YAML Data Validation with JSON Schema](https://infrastructureascode.ch/yaml_validation.html) - Explains how JSON schema can be used to validate YAML files and how syntax highlighting can be added to the IDE for the YAML files.
  - [YAML syntax validator](https://yamllint.readthedocs.io/en/latest/) - YAML online parser.
- - [YAML idiosyncrasies](https://docs.saltstack.com/en/latest/topics/troubleshooting/yaml_idiosyncrasies.html) -- Document with the most common YAML idiosyncrasies, hosted under the SaltStack docs, but not specific to Salt or any other tool.
+ - [YAML idiosyncrasies](https://docs.saltproject.io/en/latest/topics/troubleshooting/yaml_idiosyncrasies.html) -- Document with the most common YAML idiosyncrasies, hosted under the Salt Project docs, but not specific to Salt or any other tool.
 
 ### JSON
 
  - [Awesome JSON](https://github.com/burningtree/awesome-json) - A curated list of awesome JSON libraries and resources.
- - [Getting Started and Basics](https://www.codecademy.com/courses/javascript-beginner-en-xTAfX/0/1) - JSON Basics.
+ - [Getting Started and Basics](https://www.codecademy.com/learn/introduction-to-javascript) - JSON Basics.
  - [JSON diff](https://extendsclass.com/json-diff.html) - An online JSON diff tool.
  - [JSON 2 YAML](https://www.json2yaml.com/) - An online JSON to YAML conversion tool.
  - [JSON Viewer Tool](https://jsonviewertool.com/json-to-yaml) - Free client-side JSON to YAML converter with configurable output (indent, quoting, null style).
@@ -189,8 +187,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 
  - [Cisco Labs YANG Introduction](https://developer.cisco.com/learning/lab/intro-yang/step/1) - Introducing YANG Data Modeling for the Network.
  - [IETF RFC](https://tools.ietf.org/html/rfc6020) - The IETF RFC on YANG.
- - [YANG for dummies](https://napalm-automation.net/yang-for-dummies/) - NAPALM YANG introduction.
- - [YANG fundamentals](https://www.devnetexperttraining.com/devnet-articles/yang-fundamentals) - A walkthrough video on how to build your own YANG model.
+ - [YANG for dummies](https://web.archive.org/web/20201206181611/https://napalm-automation.net/yang-for-dummies/) - NAPALM YANG introduction (archived).
 
 ### Jinja2
 
@@ -201,18 +198,18 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 
 ### RESTCONF
 
- - [RESTCONF requests for IOS-XE](https://www.devnetexperttraining.com/articles/restconf-operations) - How to combine HTTP path, method and payload for IOS-XE restconf operations.
+ - [RESTCONF requests for IOS-XE](https://web.archive.org/web/20230926132552/https://www.devnetexperttraining.com/articles/restconf-operations) - How to combine HTTP path, method and payload for IOS-XE restconf operations (archived).
 
 ### NETCONF
 
- - [NETCONF message layers](https://www.devnetexperttraining.com/articles/netconf-anatomy) - A view into the payload of NETCONF XML documents and layers.
+ - [NETCONF message layers](https://ccie-automation.com/blog/netconf-anatomy/) - A view into the payload of NETCONF XML documents and layers.
 
 ## Python
 
  - [Awesome Python](https://github.com/vinta/awesome-python) - A curated list of awesome Python frameworks, libraries, software and resources.
  - [Learn Python the Hard Way](https://learnpythonthehardway.org) - Learn Python The Hard Way takes you from absolute zero to able to read and write basic Python, giving you the tools to understand other documentation and books about Python.
  - [Python at Codecademy](https://www.codecademy.com/learn/learn-python-3) - Learn Python by Codecademy.
- - [Python data structures](https://www.devnetexperttraining.com/articles/python-looping) - Examples on how to access data in nested structures of lists and dicts.
+ - [Python data structures](https://ccie-automation.com/blog/python-lists-and-dicts/) - Examples on how to access data in nested structures of lists and dicts.
  - [Python Programming Guides and Tutorials - Python Central](https://pythoncentral.io/) - Experienced Python programmers and enthusiasts from around the world that are eager to share their experience.
  - [Real Python](https://www.realpython.com) - Real Python is a leading provider of online Python education. They regularly publish new articles, books, courses, and videos of basic to advanced Python concepts.
 
@@ -234,20 +231,20 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
    - [NX_API Coming soon]() - Coming Soon.
    - [Cisco NX-API](https://developer.cisco.com/site/nx-api/) - Main DEVNET page for NX-API docs.
  - [Checkpoint Management API](https://sc1.checkpoint.com/documents/latest/APIs/#web/) - Checkpoint Management REST API docs.
- - [Cumulus Networks HTTP API](https://docs.cumulusnetworks.com/cumulus-linux/System-Configuration/HTTP-API/) - Cumulus Networks REST API docs.
+ - [NVIDIA Cumulus Linux NVUE API](https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-519/System-Configuration/NVIDIA-User-Experience-NVUE/NVUE-API/) - Cumulus Linux REST API docs (the NVUE API supersedes the legacy Cumulus Linux HTTP API).
  - Extreme Networks:
    - [EXOS REST API](https://github.com/extremenetworks/EXOS_Apps/tree/master/REST) - Documentation and examples for ExtremeSwitching ExtremeXOS RESTCONF API.
    - [EXOS JSONRPC Interface](https://github.com/extremenetworks/EXOS_Apps/tree/master/JSONRPC) - Documentation and examples for ExtremeSwitching ExtremeXOS JSONRPC API.
    - [EXOS Python API](https://api.extremenetworks.com/EXOS/ProgramInterfaces/PYTHONAPI/?_ga=2.86707664.93471558.1615766490-270125121.1613692686) - Documentation for writing Python applications that run on ExtremeXOS based switches.
- - [F5](https://devcentral.f5.com/d/icontrolr-rest-api-user-guide-version-1300-241) - REST API User Guide, Version 13.0.0.
- - [Infoblox Perl API](https://demogm1.infoblox.com/api/doc/) and [Infoblox REST API](https://demogm1.infoblox.com/wapidoc/)
+ - [F5 iControl REST](https://clouddocs.f5.com/api/icontrol-rest/) - iControl REST API documentation and user guides.
+ - [Infoblox NIOS Documentation](https://docs.infoblox.com/space/NIOS/35400616/NIOS) - Infoblox NIOS documentation including the WAPI (RESTful API) reference. The legacy Perl API (PAPI) was deprecated in NIOS 8.3.
  - IP Infusion OcNOS:
    - [OcNOS NETCONF User Manual](https://documentation.ipinfusion.com/ocnos-sp-netconf-user-manual-7.0/Default.htm) - NETCONF and YANG on OcNOS, including candidate datastore, confirmed commit and validate.
    - [OcNOS Streaming Telemetry Guide](https://documentation.ipinfusion.com/ocnos-sp-streaming-telemetry-7.0/Default.htm) - gNMI dial-in and dial-out telemetry with OpenConfig and native YANG models.
  - [Juniper JUNOS API](https://www.juniper.net/documentation/en_US/junos/information-products/pathway-pages/rest-api/rest-api.html) - JUNOS REST API Guide.
  - [Meraki Dashboard API](https://dashboard.meraki.com/api_docs) - Manage network environments within Meraki's cloud management tools.
    - [Meraki Dashboard API What's New](https://create.meraki.io/whats-new/) - Documentation of changes to API endpoints.
- - [Palo Alto Networks PAN-OS API](https://www.paloaltonetworks.com/documentation/80/pan-os/xml-api) - PAN-OS 8.0 XML API Reference.
+ - [Palo Alto Networks PAN-OS API](https://docs.paloaltonetworks.com/pan-os/11-1/pan-os-panorama-api) - PAN-OS and Panorama XML/REST API Usage Guide.
 
  ## Git
 
@@ -295,22 +292,22 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 
 ## Puppet
 
- - [Managing a Cisco switch with Puppet](http://www.scottyob.com/2012/12/08/my-experiences-of-managing-a-cisco-switch-with-puppet/) - My experiences of managing a Cisco switch with Puppet.
+ - [Managing a Cisco switch with Puppet](https://web.archive.org/web/20230321103057/https://www.scottyob.com/2012/12/08/my-experiences-of-managing-a-cisco-switch-with-puppet/) - My experiences of managing a Cisco switch with Puppet (archived).
 
 ## Salt
 
  - [Napalm-Salt Repository](https://github.com/napalm-automation/napalm-salt) - The NAPALM-Salt Repository.
  - [salt-nornir](https://github.com/dmulyalin/salt-nornir) - proxy minion to manage network with SaltStack and Nornir using Netmiko, NAPALM, Scrapli, Ncclient, PyGNMI, PyATS based plugins to name a few.
  - [salt-sproxy](https://github.com/mirceaulinic/salt-sproxy) - Salt plugin to automate the management and configuration of (network) devices at scale, without running (Proxy) Minions.
- - [Salt in 10 minutes](https://docs.saltstack.com/en/latest/topics/tutorials/walkthrough.html) - Salt in 10 minutes.
- - [Salt high availability and fault tolerance](https://docs.saltstack.com/en/latest/topics/highavailability/index.html) - Salt high availability and fault tolerance.
+ - [Salt in 10 minutes](https://docs.saltproject.io/en/latest/topics/tutorials/walkthrough.html) - Salt in 10 minutes.
+ - [Salt high availability and fault tolerance](https://docs.saltproject.io/en/latest/topics/highavailability/index.html) - Salt high availability and fault tolerance.
  - [Salt RIPE-74](https://ripe74.ripe.net/presentations/18-RIPE-74-Network-automation-at-scale-up-and-running-in-60-minutes.pdf) - Event-driven network automation using Salt: up and running in 60 minutes.
- - [Salt 2016.11](https://docs.saltstack.com/en/develop/topics/releases/2016.11.0.html#network-automation-napalm) - Salt 2016.11 (Carbon) release notes.
- - [Salt 2017.7](https://docs.saltstack.com/en/develop/topics/releases/2017.7.0.html#network-automation) - Salt 2017.7 (Nitrogen) release notes.
- - [SaltStack fundamentals](https://docs.saltstack.com/en/getstarted/fundamentals/) - Getting Started Guide walks you through the fundamental concepts you need to learn as you start using SaltStack.
- - [SaltStack configuration management](https://docs.saltstack.com/en/getstarted/config/) - SaltStack Configuration Management.
- - [SaltStack Network Automation](https://docs.saltstack.com/en/develop/topics/network_automation/index.html) - SaltStack Network Automation Overview.
- - [Using Salt at scale](https://docs.saltstack.com/en/latest/topics/tutorials/intro_scale.html) - Using Salt at scale.
+ - [Salt 2016.11](https://docs.saltproject.io/en/latest/topics/releases/2016.11.0.html) - Salt 2016.11 (Carbon) release notes.
+ - [Salt 2017.7](https://docs.saltproject.io/en/latest/topics/releases/2017.7.0.html) - Salt 2017.7 (Nitrogen) release notes.
+ - [Salt fundamentals](https://docs.saltproject.io/en/latest/topics/index.html) - Introduction to Salt: the fundamental concepts you need to learn as you start using Salt.
+ - [Salt configuration management](https://docs.saltproject.io/en/latest/topics/states/index.html) - Salt Configuration Management.
+ - [Salt Network Automation](https://docs.saltproject.io/en/latest/topics/network_automation/index.html) - Salt Network Automation Overview.
+ - [Using Salt at scale](https://docs.saltproject.io/en/latest/topics/tutorials/intro_scale.html) - Using Salt at scale.
 
 ## StackStorm
  - [StackStorm Repository](https://github.com/StackStorm/st2) - StackStorm (aka "IFTTT for Ops") is event-driven automation commonly used for auto-remediation, security responses, facilitated troubleshooting, complex deployments, and more. Includes rules engine, workflow, 1800+ integrations, native ChatOps and so forth.
@@ -430,7 +427,6 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 
  - [J2Live - TTL255](https://j2live.ttl255.com/) - Online Jinja2 parser. Additional support for Ansible and Salt filters.
  - [Jinja 101](https://jinja101.infrastructureascode.ch/) - Online Jinja2 parser with Ansible, SaltStack and Stackstorm filter support. Jinja2 environment settings can be configured.
- - [TD4a](https://td4a.codethenetwork.com/) - Advanced online rendering tool.
  - [textfsm.nornir.tech](https://textfsm.nornir.tech/) - Online development tool for Jinja2 templates and more.
 
 ### TextFSM
@@ -529,11 +525,10 @@ models that enable capacity planning, network optimization and what-if scenario 
 - [The Unicorn Project](https://itrevolution.com/the-unicorn-project/) - See the concepts of Agile and DevOps following a Developer viewpoint.
 
 # Vendor Agnostic Products
-- [Anuta Networks ATOM](https://www.anutanetworks.com/anuta-atom-overview/) - Monitoring & Closed-Loop Automation for Multi-Vendor Networks.
-- [Apstra](https://www.apstra.com/products/) - The Apstra Operating System (AOS) is a vendor-agnostic distributed operating system for the data center network that enables business agility, dramatically scales operational efficiency, and reduces downtime.
+- [Apstra](https://www.juniper.net/us/en/products/network-automation/apstra.html) - The Apstra Operating System (AOS) is a vendor-agnostic distributed operating system for the data center network. Apstra was acquired by Juniper and is now offered by HPE Networking as Data Center Director.
 - [Cisco NSO](https://cisco.com/go/nso) - NSO (former Tail-f NCS) is a multi-vendor automation and orchestration platform for physical and virtual networks for over 80+ vendors. NSO provides YANG-based programmability through a wide variety of interfaces including CLI, RESTCONF, NETCONF, Java, Python and web UI.
  - [Forward Networks](https://forwardnetworks.com) - Forward Enterprise documents, searches, verifies, and predicts the behavior of your network by creating an always-accurate software copy of your entire network infrastructure for both on-prem and cloud.
-- [Glue](http://gluenetworks.com/about-us-the-glue-team/) - With Gluware, the Glue Networks vision and team are continuing to trail-blaze at the forefront of the networking industry with multi-vendor orchestration solutions for Data Center, WAN and LAN networks.
+- [Glue](https://gluware.com/) - With Gluware, the Glue Networks vision and team are continuing to trail-blaze at the forefront of the networking industry with multi-vendor orchestration solutions for Data Center, WAN and LAN networks.
 - [Intentionet](https://www.intentionet.com/) - Intentionet provides a hosted or on-premise network validation software solution based on [Batfish](http://www.batfish.org). Intentionet Sage's model-based network simulation enables pre-commit validation for all network changes, ensuring only correct changes are pushed to the network, thereby reducing outages and breaches while improving network agility.
 - [IP Fabric](https://ipfabric.io/) - Network assurance tool with vendor agnostic network discovery, inventory, modelling and mapping of on-prem and cloud networks.  Snapshots create a point-in-time view to verify that network behaves as intended after changes. GUI supports your network documentation with accurate, live network representation, and API used to keep all your SoT, automation tooling and monitoring up to date.
 - [narrowin Explorer](https://narrowin.com/en/explorer) - Interactive map for navigating multi-vendor IT/OT networks and querying operational state, device configurations, logs, and network intent.
@@ -547,7 +542,7 @@ models that enable capacity planning, network optimization and what-if scenario 
 - [Arista CloudVision](https://www.arista.com/en/products/eos/eos-cloudvision) - CloudVision is Arista’s modern, multi-domain management platform that leverages cloud networking principles to deliver a simplified NetOps experience.
 - [Cisco DNA Center](https://developer.cisco.com/dnacenter/) - Cisco DNA Center automates campus networks for faster workflows, faster troubleshooting through more visibility, and policy-driven security (inc. [SDA](https://www.cisco.com/c/en/us/solutions/enterprise-networks/software-defined-access/index.html)).
 - [Cisco Meraki](https://meraki.cisco.com/) - Cisco Meraki is the leader in cloud controlled WiFi, routing, and security. Secure and scalable, Cisco Meraki enterprise networks simply work.
-- [Cisco Viptela](http://viptela.com/) - Viptela provides Software-Defined Wide Area Network (SD-WAN) technology that allows global companies to build cost-effective WANs.
+- [Cisco Viptela](https://www.cisco.com/site/us/en/solutions/networking/sdwan/catalyst/index.html) - Viptela's Software-Defined Wide Area Network (SD-WAN) technology, acquired by Cisco and now offered as Cisco Catalyst SD-WAN.
 - [Cumulus Networks NetQ](https://cumulusnetworks.com/products/netq/) - Cumulus NetQ is a highly-scalable, modern network operations tool set that provides visibility into your overlay and underlay networks in real-time. NetQ delivers actionable insights and operational intelligence about the health of your data center — from the container, virtual machine, or host, all the way to the switch and port, enabling a NetDevOps approach.
 - [Oracle Talari](https://www.oracle.com/industries/communications/enterprise-communications/products/talari-platforms.html) - Talari Networks SD-WAN technology.
 
@@ -561,22 +556,22 @@ models that enable capacity planning, network optimization and what-if scenario 
 
 ## Podcasts Episodes
 
-- [Network Collective EPISODE 10](https://thenetworkcollective.com/2017/08/ep10-grassroots-automation/) - GRASSROOTS AUTOMATION.
+- [Network Collective EPISODE 10](http://web.archive.org/web/20240423111136/http://thenetworkcollective.com/2017/08/ep10-grassroots-automation/) - GRASSROOTS AUTOMATION (archived).
 - [Network Collective Infrastructure as Code 101](https://networkcollective.com/2019/09/infrastructure-as-code/) Introduction to Infrastructure as Code with Damien Garros and Ken Celenza.
-- [Packet Pushers Datanauts 80](https://packetpushers.net/podcast/podcasts/datanauts-080-network-automation-telemetry/) - The Current State Of Network Automation & Telemetry.
+- [Packet Pushers Datanauts 80](http://web.archive.org/web/20171118195827/http://packetpushers.net:80/podcast/podcasts/datanauts-080-network-automation-telemetry/) - The Current State Of Network Automation & Telemetry (archived).
 - [Packet Pushers Day Two Cloud 043](https://packetpushers.net/podcast/day-two-cloud-043-git-for-ops-people/) - Git For Ops People with Damien Garros.
+- [Packet Pushers Heavy Networking #198](https://packetpushers.net/podcasts/heavy-networking/hn198-kirk-byers-network-automation-python-ansible/) - Kirk Byers on Network Automation with Python & Ansible.
 - [Packet Pushers Heavy Networking #445](https://packetpushers.net/podcast/heavy-networking-445-an-introduction-to-the-nornir-automation-framework/) - David Barroso, Kirk Byers, and Dmitri Figol on Nornir.
 - [Packet Pushers Heavy Networking #498](https://packetpushers.net/podcast/heavy-networking-498-creating-a-single-source-of-truth-for-network-automation/) - Creating A Single Source Of Truth For Network Automation with Tim Schreyack.
-- [Packet Pushers PQ Show 81](https://packetpushers.net/podcast/podcasts/pq-show-81-network-testing-todd/) - Network Testing With ToDD.
-- [Packet Pushers PQ Show 99](https://packetpushers.net/podcast/podcasts/pq-show-99-netmiko-napalm-network-automation/) - Netmiko & NAPALM For Network Automation.
-- [Packet Pushers PQ Show 116](https://packetpushers.net/podcast/podcasts/pq-show-116-practical-yang-network-automation/) - Practical YANG For Network Automation.
-- [Packet Pushers PQ Show 135](https://packetpushers.net/podcast/podcasts/pq-135-mastering-python-networking-book/) - Mastering Python Networking – The Book.
-- [Packet Pushers PQ Show 198](https://packetpushers.net/podcast/podcasts/show-198-kirk-byers-network-automation-python-ansible/) - Kirk Byers on Network Automation with Python & Ansible.
-- [Packet Pushers Show 176](https://packetpushers.net/podcast/podcasts/show-176-intro-to-python-automation-for-network-engineers/) - Intro to Python & Automation for Network Engineers.
-- [Packet Pushers Show 333](https://packetpushers.net/podcast/podcasts/show-333-orchestration-vs-automation/) - Automation & Orchestration In Networking.
-- [Packet Pushers Show 351](https://packetpushers.net/podcast/podcasts/show-351-design-build-13-network-orchestration-salt/) -  Design & Build 13: Network Orchestration with Salt.
-- [Packet Pushers Show 353](https://packetpushers.net/podcast/podcasts/show-353-business-impact-network-automation/) - The Business Impact Of Network Automation.
-- [Packet Pushers Show 368](https://packetpushers.net/podcast/podcasts/show-368-radical-change-devops-automation/) - Show 368: Radical Change, DevOps & Automation.
+- [Packet Pushers PQ Show 81](http://web.archive.org/web/20171118195314/http://packetpushers.net:80/podcast/podcasts/pq-show-81-network-testing-todd/) - Network Testing With ToDD (archived).
+- [Packet Pushers PQ Show 99](http://web.archive.org/web/20180623004225/http://packetpushers.net:80/podcast/podcasts/pq-show-99-netmiko-napalm-network-automation/) - Netmiko & NAPALM For Network Automation (archived).
+- [Packet Pushers PQ Show 116](http://web.archive.org/web/20180606212251/http://packetpushers.net:80/podcast/podcasts/pq-show-116-practical-yang-network-automation/) - Practical YANG For Network Automation (archived).
+- [Packet Pushers PQ Show 135](http://web.archive.org/web/20180623003535/http://packetpushers.net:80/podcast/podcasts/pq-135-mastering-python-networking-book/) - Mastering Python Networking – The Book (archived).
+- [Packet Pushers Show 176](https://packetpushers.net/podcasts/heavy-networking/hn176-intro-to-python-automation-for-network-engineers/) - Intro to Python & Automation for Network Engineers.
+- [Packet Pushers Show 333](https://packetpushers.net/podcasts/heavy-networking/hn333-orchestration-vs-automation/) - Automation & Orchestration In Networking.
+- [Packet Pushers Show 351](https://packetpushers.net/podcasts/heavy-networking/hn351-design-build-13-network-orchestration-salt/) -  Design & Build 13: Network Orchestration with Salt.
+- [Packet Pushers Show 353](https://packetpushers.net/podcasts/heavy-networking/hn353-business-impact-network-automation/) - The Business Impact Of Network Automation.
+- [Packet Pushers Show 368](https://packetpushers.net/podcasts/heavy-networking/hn368-radical-change-devops-automation/) - Show 368: Radical Change, DevOps & Automation.
 - [Packet Pushers Show 402](https://packetpushers.net/podcast/weekly-show-402-building-a-network-automation-framework/) - Show 402 - Building A Network Automation Framework
 - [Packet Pushers Show 532](https://packetpushers.net/podcast/heavy-networking-532-scrapli-is-a-netmiko-alternative/) - Scrapli Is A Netmiko Alternative - Show 532 with Carl Montanari and Dmitry Figol.
 - [Packet Pushers Show 537](https://packetpushers.net/ansible-or-terraform-choose-one/) - Ansible Or Terraform: Choose One with Josh VanDeraa and Ned Bellavance.
